@@ -5,7 +5,6 @@ I'm a Computer Science student at **VIT Bhopal**, passionate about **Software De
 - 💻 **Skills:** Java, JavaScript, TypeScript, React, Next.js, Spring Boot, Data Structures, Algorithms, Object-Oriented Programming (OOP), Git, JDBC, MySQL, PostgreSQL, AI Integration
 - 🌱 I'm currently learning more about **UI Designing**, **AI-powered Applications**, and **Software Development**.
 - 📫 Connect with me on **LinkedIn:** https://www.linkedin.com/in/kanishka-kanishka-192468290/
-
 ---
 
 ## 🚀 My Projects
